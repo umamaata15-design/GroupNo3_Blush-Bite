@@ -1,0 +1,27 @@
+This is the CSS style for this website
+<style>
+body {
+background-color: #FFF9F4;
+font-family: Times New Roman;
+}
+h1 {
+color: #702D42;
+text-align: center;
+}
+h2 {
+color: #A86C78;
+}
+p {
+color: #702D42;
+font-size: 18px;
+}
+img {
+display: block;
+margin: auto;
+border-radius: 50%;
+}
+a {
+color: #702D42;
+font-size: 18px;
+}
+</style>
