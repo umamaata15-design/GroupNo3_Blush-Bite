@@ -11,6 +11,9 @@ text-align: center;
 h2 {
 color: #A86C78;
 }
+h3 {
+color: #A86C78;
+}
 p {
 color: #702D42;
 font-size: 18px;
